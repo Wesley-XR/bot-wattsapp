@@ -2,7 +2,7 @@ from flask import Flask
 app = Flask(__name__)
 
 produtos = [
-    {"nome": "Lâmpada LED T10 Painel Moto", "preco": "R$ 9,90", "old": "R$ 19,90", "emoji": "💡", "link": "COLOQUE_SEU_LINK_AQUI"},
+    {"nome": "Parafusadeira Furadeira 1X Bateria 25V Nakasaki Sem Fio Profissional Kit Completo com Maleta", "preco": "R$ 88,35", "old": "R$ 19,90", "emoji": "💡", "link": "https://s.shopee.com.br/80EhFC4rhr"},
     {"nome": "Farol LED Projetor H4 Moto", "preco": "R$ 59,90", "old": "R$ 129,90", "emoji": "🏍️", "link": "COLOQUE_SEU_LINK_AQUI"},
     {"nome": "Suporte Celular Moto", "preco": "R$ 24,90", "old": "R$ 49,90", "emoji": "📱", "link": "COLOQUE_SEU_LINK_AQUI"},
     {"nome": "Fone Bluetooth Sem Fio", "preco": "R$ 39,90", "old": "R$ 89,90", "emoji": "🎧", "link": "COLOQUE_SEU_LINK_AQUI"},
