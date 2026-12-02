@@ -31,7 +31,11 @@ def home():
     </div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px;max-width:800px;margin:auto">{cards}</div>
     <p style="text-align:center;color:#888;padding:20px">© Achadinhos Top - Links de afiliado</p>
-    </body></html>
+    <a href="https://wa.me/5563999581231?text=Oi!%20Vim%20pela%20loja%20Achadinhos%20Top%20e%20quero%20saber%20mais!" 
+   style="position:fixed; bottom:20px; right:20px; background:#25D366; color:white; padding:15px 20px; border-radius:50px; font-weight:bold; text-decoration:none; box-shadow:0 4px 15px rgba(0,0,0,0.3); z-index:999; font-family:Arial;">
+   💬 Falar no WhatsApp
+</a>
+</body></html>
     """
 
 import os
